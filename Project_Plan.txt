@@ -1,0 +1,5 @@
+Project Plan
+1. Define project requirements
+2. Assign project resources
+3. Track project progress
+4. Complete project delivery
