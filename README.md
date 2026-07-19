@@ -1,1 +1,3 @@
-# PMO-Office
+# PMO Office Inventory
+
+Initial project tracking repository.
